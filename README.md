@@ -28,6 +28,11 @@ src/
   fetch_isone_demand.py   # ISO-NE JSON -> tidy hourly rows
   run_pipeline.py         # runs both
 data/                     # CSV + SQLite outputs land here
+cloud_function/
+  collector/              # self-contained Gen2 Cloud Function (both sources -> GCS)
+.github/workflows/
+  deploy-collector.yml    # CI/CD: WIF auth -> deploy CF -> hourly Cloud Scheduler
+GCP_SETUP.md              # one-time Cloud Shell setup (same pattern as myscrapers-labs)
 ```
 
 ## Quick start
@@ -58,9 +63,29 @@ to GCP, only `db.py` changes — the fetch scripts stay identical. The BigQuery
 write is stubbed at the bottom of `db.py` so students can see exactly where it
 plugs in.
 
+## Deploying to GCP (GitHub Actions)
+
+The repo ships with the same CI/CD architecture as
+[myscrapers-labs](https://github.com/drdave-teaching): pushing to `main`
+deploys `cloud_function/collector` as a Gen2 Cloud Function via **Workload
+Identity Federation** (no service-account keys in GitHub), then creates a
+**Cloud Scheduler** job that invokes it at :05 past every hour (ET). Each run
+writes a fresh NDFD forecast snapshot plus recent ISO-NE demand days to GCS:
+
+```
+gs://<bucket>/ndfd/dt=YYYY-MM-DD/ndfd_HHMM.csv
+gs://<bucket>/isone/day=YYYY-MM-DD.csv
+```
+
+One-time setup (APIs, service accounts, WIF, bucket, repo variables/secrets)
+is fully scripted in **[GCP_SETUP.md](GCP_SETUP.md)** — paste the blocks into
+Cloud Shell in order. Until that's done, the deploy workflow will simply fail
+at the Auth step, which is expected.
+
 ## Roadmap
 
-- [ ] Add BigQuery / GCP storage backend
-- [ ] Swap in alternate weather sources (NWS gridpoint API, observations)
-- [ ] Schedule hourly collection (cron / Cloud Scheduler)
+- [x] Local pipeline: CSV + SQLite
+- [x] CI/CD scaffold: Cloud Function + Cloud Scheduler via GitHub Actions (needs one-time GCP_SETUP.md)
+- [ ] BigQuery tables on top of the GCS CSVs (external tables or load jobs)
+- [ ] Swap in alternate weather sources (NWS gridpoint API, observations, NDFD archive vintages)
 - [ ] Join demand vs. forecast for a load-vs-weather teaching notebook
