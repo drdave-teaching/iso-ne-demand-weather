@@ -24,7 +24,10 @@ LOCATION_LABEL = os.environ.get("LOCATION_LABEL", "Hartford, CT")
 
 NDFD_URL = ("https://digital.weather.gov/xml/sample_products/"
             "browser_interface/ndfdXMLclient.php")
+# Hourly weather graph feed (the FcstType=graphical page, as XML)
+NWS_HOURLY_URL = "https://forecast.weather.gov/MapClick.php"
 ISONE_BASE_URL = "https://webservices.iso-ne.com/api/v1.1"
+NWS_HEADERS = {"User-Agent": "drdave-teaching-demo (david.w.wanik@gmail.com)"}
 
 NDFD_ELEMENTS = [
     "maxt", "mint", "temp", "dew", "appt", "pop12", "qpf", "snow", "sky",
@@ -77,6 +80,60 @@ def fetch_ndfd() -> pd.DataFrame:
     return pd.DataFrame(rows), issued
 
 
+# ---- NWS hourly graphical forecast (digitalDWML) ----------------------------
+
+def _weather_summary(wc) -> str:
+    parts = []
+    for v in wc.findall("value"):
+        bits = [v.get("coverage"), v.get("intensity"), v.get("weather-type")]
+        parts.append(" ".join(b for b in bits if b and b != "none"))
+    return "; ".join(p for p in parts if p)
+
+
+def fetch_nws_hourly() -> pd.DataFrame:
+    """168-hour hourly forecast: the feed behind the hourly weather graph."""
+    resp = requests.get(
+        NWS_HOURLY_URL,
+        params={"lat": HARTFORD_LAT, "lon": HARTFORD_LON,
+                "FcstType": "digitalDWML"},
+        headers=NWS_HEADERS, timeout=60)
+    resp.raise_for_status()
+
+    root = ET.fromstring(resp.text)
+    data = root.find("data")
+    if data is None:
+        raise ValueError("No <data> block in digitalDWML response")
+
+    layouts = {}
+    for tl in data.findall("time-layout"):
+        layouts[tl.findtext("layout-key")] = \
+            [t.text for t in tl.findall("start-valid-time")]
+    issued = (root.findtext("head/product/creation-date")
+              or dt.datetime.utcnow().isoformat())
+    point_desc = data.findtext("location/description") or LOCATION_LABEL
+
+    rows = []
+    for el in data.find("parameters"):
+        times = layouts.get(el.get("time-layout"), [])
+        el_type = el.get("type") or el.tag
+        children = el.findall("value") or el.findall("weather-conditions")
+        for i, v in enumerate(children):
+            val = ((v.text or "").strip() if v.tag == "value"
+                   else _weather_summary(v))
+            rows.append({
+                "location": point_desc,
+                "issued_time": issued,
+                "valid_time": times[i] if i < len(times) else None,
+                "series": f"{el.tag}:{el_type}",
+                "element": el.tag,
+                "element_type": el_type,
+                "name": el.findtext("name") or el.tag,
+                "value": val,
+                "units": el.get("units", ""),
+            })
+    return pd.DataFrame(rows)
+
+
 # ---- ISO-NE ------------------------------------------------------------------
 
 def fetch_isone(day: dt.date) -> pd.DataFrame:
@@ -122,10 +179,19 @@ def entrypoint(request: Request):
         ndfd_df, issued = fetch_ndfd()
         path = f"ndfd/dt={now:%Y-%m-%d}/ndfd_{now:%H%M}.csv"
         written.append(upload_csv(ndfd_df, path))
-    except Exception as e:  # keep going -- one source failing shouldn't kill both
+    except Exception as e:  # keep going -- one source failing shouldn't kill the rest
         errors.append(f"ndfd: {e}")
 
-    # 2) Demand: grab recent settled days (re-writing a day is fine, the
+    # 2) Weather, hourly-graph version: 168 hourly steps, a second "vintage"
+    #    of the forecast to compare against NDFD.
+    try:
+        nws_df = fetch_nws_hourly()
+        path = f"nws_hourly/dt={now:%Y-%m-%d}/nws_{now:%H%M}.csv"
+        written.append(upload_csv(nws_df, path))
+    except Exception as e:
+        errors.append(f"nws_hourly: {e}")
+
+    # 3) Demand: grab recent settled days (re-writing a day is fine, the
     #    blob is simply replaced with the latest version).
     if ISONE_USERNAME and ISONE_PASSWORD:
         end = now.date() - dt.timedelta(days=1)

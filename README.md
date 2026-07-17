@@ -11,12 +11,20 @@ backend to Google Cloud (BigQuery) later.
 | Dataset | Source | Auth | Resolution |
 |---|---|---|---|
 | Electricity demand | [ISO-NE Web Services API](https://www.iso-ne.com/participate/support/web-services-data) (`/hourlysysload`) | Free account (HTTP Basic) | Hourly |
-| Weather forecast | [NDFD REST](https://digital.weather.gov/xml/rest.php) (`ndfdXMLclient.php`) | None | All forecast elements |
+| Weather forecast (NDFD) | [NDFD REST](https://digital.weather.gov/xml/rest.php) (`ndfdXMLclient.php`) | None | Mixed (element-dependent) |
+| Weather forecast (hourly graph) | [NWS MapClick](https://forecast.weather.gov/MapClick.php?lat=41.7658&lon=-72.6734&FcstType=graphical) `FcstType=digitalDWML` | None | Hourly × 168 h |
 
-The weather side grabs **every** NDFD element the service exposes for the point
-(temperature, dewpoint, apparent temp, wind speed/direction/gust, sky cover,
-relative humidity, precip probability, QPF, snow, visibility, ceiling, heat
-risk, hazards, and more) and stores them in tidy long form.
+Two deliberate "versions of weather," both stored in the same tidy long form:
+
+- **NDFD REST** grabs every element the service exposes for the point
+  (temperature, dewpoint, apparent temp, wind speed/direction/gust, sky cover,
+  relative humidity, precip probability, QPF, snow, visibility, ceiling, heat
+  risk, hazards, ...) on each element's native time step.
+- **NWS hourly graph** is the machine-readable feed behind the point-and-click
+  [hourly weather graph](https://forecast.weather.gov/MapClick.php?lat=41.7658&lon=-72.6734&FcstType=graphical):
+  all 11 fields on that graph (hourly temp, dew point, heat index, POP, wind
+  speed/gust/direction, cloud cover, humidity, hourly QPF, weather text) at a
+  clean hourly step — ideal for joining against hourly demand.
 
 ## Layout
 
@@ -25,6 +33,7 @@ src/
   config.py               # paths, location, endpoints, credentials-from-env
   db.py                   # storage layer: CSV + SQLite (BigQuery hook stubbed)
   fetch_ndfd_hartford.py  # NDFD DWML -> tidy rows
+  fetch_nws_hourly.py     # NWS hourly-graph digitalDWML -> tidy hourly rows
   fetch_isone_demand.py   # ISO-NE JSON -> tidy hourly rows
   run_pipeline.py         # runs both
 data/                     # CSV + SQLite outputs land here
@@ -74,6 +83,7 @@ writes a fresh NDFD forecast snapshot plus recent ISO-NE demand days to GCS:
 
 ```
 gs://<bucket>/ndfd/dt=YYYY-MM-DD/ndfd_HHMM.csv
+gs://<bucket>/nws_hourly/dt=YYYY-MM-DD/nws_HHMM.csv
 gs://<bucket>/isone/day=YYYY-MM-DD.csv
 ```
 
@@ -87,5 +97,6 @@ at the Auth step, which is expected.
 - [x] Local pipeline: CSV + SQLite
 - [x] CI/CD scaffold: Cloud Function + Cloud Scheduler via GitHub Actions (needs one-time GCP_SETUP.md)
 - [ ] BigQuery tables on top of the GCS CSVs (external tables or load jobs)
-- [ ] Swap in alternate weather sources (NWS gridpoint API, observations, NDFD archive vintages)
+- [x] Second weather source: NWS hourly-graph feed (digitalDWML)
+- [ ] More weather versions (NWS gridpoint API, observations, NDFD archive vintages)
 - [ ] Join demand vs. forecast for a load-vs-weather teaching notebook

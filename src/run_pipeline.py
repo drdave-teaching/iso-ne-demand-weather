@@ -5,6 +5,7 @@ demand half runs only if ISO-NE credentials are present.
 """
 
 import fetch_ndfd_hartford
+import fetch_nws_hourly
 import fetch_isone_demand
 from config import ISONE_PASSWORD, ISONE_USERNAME
 
@@ -14,6 +15,11 @@ def main():
     print("NDFD weather forecast  ->  Hartford, CT")
     print("=" * 60)
     fetch_ndfd_hartford.main()
+
+    print("\n" + "=" * 60)
+    print("NWS hourly graphical forecast (digitalDWML)  ->  Hartford, CT")
+    print("=" * 60)
+    fetch_nws_hourly.main()
 
     print("\n" + "=" * 60)
     print("ISO-NE hourly demand")

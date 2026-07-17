@@ -25,6 +25,7 @@ DATA_DIR.mkdir(exist_ok=True)
 SQLITE_PATH = DATA_DIR / "energy_weather.db"
 ISONE_CSV = DATA_DIR / "isone_demand.csv"
 NDFD_CSV = DATA_DIR / "ndfd_hartford.csv"
+NWS_CSV = DATA_DIR / "nws_hourly_hartford.csv"
 
 # --- Location: Hartford, Connecticut ----------------------------------------
 # Downtown Hartford. Override with env vars if you want a different point.
@@ -46,6 +47,11 @@ NDFD_URL = (
     "https://digital.weather.gov/xml/sample_products/"
     "browser_interface/ndfdXMLclient.php"
 )
+
+# --- NWS hourly graphical forecast (MapClick digitalDWML) --------------------
+# Machine-readable feed behind forecast.weather.gov's hourly weather graph
+# (FcstType=graphical page). Public, no auth. 168 hourly steps.
+NWS_HOURLY_URL = "https://forecast.weather.gov/MapClick.php"
 
 # Every single-point NDFD "time-series" element we know about. We request them
 # all; the service simply omits any that aren't available for this point/time.
