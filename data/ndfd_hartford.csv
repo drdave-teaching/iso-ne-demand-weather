@@ -1,0 +1,638 @@
+location,issued_time,valid_time,series,element,element_type,name,value,units
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T08:00:00-04:00,temperature:maximum,temperature,maximum,Daily Maximum Temperature,86,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T08:00:00-04:00,temperature:maximum,temperature,maximum,Daily Maximum Temperature,86,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T08:00:00-04:00,temperature:maximum,temperature,maximum,Daily Maximum Temperature,80,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T08:00:00-04:00,temperature:maximum,temperature,maximum,Daily Maximum Temperature,84,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T08:00:00-04:00,temperature:maximum,temperature,maximum,Daily Maximum Temperature,84,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T08:00:00-04:00,temperature:maximum,temperature,maximum,Daily Maximum Temperature,86,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T08:00:00-04:00,temperature:maximum,temperature,maximum,Daily Maximum Temperature,84,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T20:00:00-04:00,temperature:minimum,temperature,minimum,Daily Minimum Temperature,64,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T20:00:00-04:00,temperature:minimum,temperature,minimum,Daily Minimum Temperature,69,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T20:00:00-04:00,temperature:minimum,temperature,minimum,Daily Minimum Temperature,59,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T20:00:00-04:00,temperature:minimum,temperature,minimum,Daily Minimum Temperature,64,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T20:00:00-04:00,temperature:minimum,temperature,minimum,Daily Minimum Temperature,68,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T20:00:00-04:00,temperature:minimum,temperature,minimum,Daily Minimum Temperature,62,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T09:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T10:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,75,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T11:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,78,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T12:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,80,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T13:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,82,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T14:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,84,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T15:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,84,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T16:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,86,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T17:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,86,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T18:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,84,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T19:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,82,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T20:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,77,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T21:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,75,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T22:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T23:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T00:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,69,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T01:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,68,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T02:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,66,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T03:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,66,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T04:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,64,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T05:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,64,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T06:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,64,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T07:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,68,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T08:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T09:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,75,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T10:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,78,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T11:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,82,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T12:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,82,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T13:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,82,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T14:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,82,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T15:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,80,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T16:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,80,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T17:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,78,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T18:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,78,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T19:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,77,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T20:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,77,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T23:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,75,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T02:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T05:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T08:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T11:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,75,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T14:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,78,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T17:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,78,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T20:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T02:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,62,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T08:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,66,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T14:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,82,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T20:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,77,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T02:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,66,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T08:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,68,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T14:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,82,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T20:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,77,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T02:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T08:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T14:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,84,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T20:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,77,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T02:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,66,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T08:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,68,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T14:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,82,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T20:00:00-04:00,temperature:hourly,temperature,hourly,Temperature,75,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T09:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,55,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T10:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,53,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T11:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,50,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T12:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,48,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T13:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,46,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T14:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,46,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T15:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,46,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T16:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,46,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T17:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,46,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T18:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,46,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T19:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,48,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T20:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,50,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T21:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,53,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T22:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,53,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T23:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,55,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T00:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,55,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T01:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,55,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T02:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,55,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T03:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,55,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T04:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,57,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T05:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,59,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T06:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,59,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T07:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,60,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T08:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,62,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T09:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,62,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T10:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,64,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T11:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,64,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T12:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,62,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T13:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,62,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T14:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,62,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T15:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,64,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T16:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,66,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T17:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,68,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T18:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,68,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T19:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,68,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T20:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T23:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T02:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T05:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,69,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T08:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,66,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T11:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,62,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T14:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,60,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T17:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,57,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T20:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,57,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T02:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,55,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T08:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,57,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T14:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,57,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T20:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,59,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T02:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,62,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T08:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,66,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T14:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,68,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T20:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,69,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T02:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T08:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T14:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,69,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T20:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,66,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T02:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,62,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T08:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,62,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T14:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,60,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T20:00:00-04:00,temperature:dew point,temperature,dew point,Dew Point Temperature,62,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T08:00:00-04:00,precipitation:liquid,precipitation,liquid,Liquid Precipitation Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T14:00:00-04:00,precipitation:liquid,precipitation,liquid,Liquid Precipitation Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T20:00:00-04:00,precipitation:liquid,precipitation,liquid,Liquid Precipitation Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T02:00:00-04:00,precipitation:liquid,precipitation,liquid,Liquid Precipitation Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T08:00:00-04:00,precipitation:liquid,precipitation,liquid,Liquid Precipitation Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T14:00:00-04:00,precipitation:liquid,precipitation,liquid,Liquid Precipitation Amount,0.98,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T20:00:00-04:00,precipitation:liquid,precipitation,liquid,Liquid Precipitation Amount,0.16,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T02:00:00-04:00,precipitation:liquid,precipitation,liquid,Liquid Precipitation Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T08:00:00-04:00,precipitation:liquid,precipitation,liquid,Liquid Precipitation Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T14:00:00-04:00,precipitation:liquid,precipitation,liquid,Liquid Precipitation Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T20:00:00-04:00,precipitation:liquid,precipitation,liquid,Liquid Precipitation Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T02:00:00-04:00,precipitation:liquid,precipitation,liquid,Liquid Precipitation Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T09:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,3,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T10:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,4,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T11:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,5,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T12:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,6,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T13:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,7,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T14:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,7,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T15:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,7,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T16:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,7,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T17:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,7,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T18:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,4,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T19:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,4,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T20:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,4,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T21:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,1,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T22:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,0,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T23:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,1,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T00:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,0,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T01:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,0,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T02:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,0,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T03:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,0,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T04:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,0,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T05:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,0,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T06:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,1,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T07:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,2,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T08:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,3,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T09:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,5,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T10:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,7,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T11:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,10,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T12:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,11,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T13:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,13,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T14:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,14,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T15:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,14,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T16:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,13,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T17:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,13,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T18:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,12,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T19:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,11,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T20:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,11,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T23:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,9,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T02:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,7,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T05:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,6,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T08:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,9,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T11:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,10,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T14:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,11,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T17:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,10,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T20:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,6,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T02:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,2,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T08:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,0,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T14:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,4,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T20:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,5,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T02:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,3,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T08:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,4,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T14:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,12,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T20:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,9,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T02:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,8,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T08:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,7,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T14:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,9,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T20:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,6,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T02:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,4,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T08:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,3,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T14:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,5,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T20:00:00-04:00,wind-speed:sustained,wind-speed,sustained,Wind Speed,3,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T09:00:00-04:00,direction:wind,direction,wind,Wind Direction,340,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T10:00:00-04:00,direction:wind,direction,wind,Wind Direction,330,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T11:00:00-04:00,direction:wind,direction,wind,Wind Direction,320,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T12:00:00-04:00,direction:wind,direction,wind,Wind Direction,310,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T13:00:00-04:00,direction:wind,direction,wind,Wind Direction,310,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T14:00:00-04:00,direction:wind,direction,wind,Wind Direction,310,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T15:00:00-04:00,direction:wind,direction,wind,Wind Direction,310,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T16:00:00-04:00,direction:wind,direction,wind,Wind Direction,310,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T17:00:00-04:00,direction:wind,direction,wind,Wind Direction,300,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T18:00:00-04:00,direction:wind,direction,wind,Wind Direction,290,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T19:00:00-04:00,direction:wind,direction,wind,Wind Direction,290,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T20:00:00-04:00,direction:wind,direction,wind,Wind Direction,290,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T21:00:00-04:00,direction:wind,direction,wind,Wind Direction,250,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T22:00:00-04:00,direction:wind,direction,wind,Wind Direction,210,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T23:00:00-04:00,direction:wind,direction,wind,Wind Direction,200,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T00:00:00-04:00,direction:wind,direction,wind,Wind Direction,0,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T01:00:00-04:00,direction:wind,direction,wind,Wind Direction,0,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T02:00:00-04:00,direction:wind,direction,wind,Wind Direction,0,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T03:00:00-04:00,direction:wind,direction,wind,Wind Direction,0,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T04:00:00-04:00,direction:wind,direction,wind,Wind Direction,0,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T05:00:00-04:00,direction:wind,direction,wind,Wind Direction,0,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T06:00:00-04:00,direction:wind,direction,wind,Wind Direction,170,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T07:00:00-04:00,direction:wind,direction,wind,Wind Direction,190,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T08:00:00-04:00,direction:wind,direction,wind,Wind Direction,190,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T09:00:00-04:00,direction:wind,direction,wind,Wind Direction,200,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T10:00:00-04:00,direction:wind,direction,wind,Wind Direction,200,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T11:00:00-04:00,direction:wind,direction,wind,Wind Direction,200,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T12:00:00-04:00,direction:wind,direction,wind,Wind Direction,200,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T13:00:00-04:00,direction:wind,direction,wind,Wind Direction,200,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T14:00:00-04:00,direction:wind,direction,wind,Wind Direction,200,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T15:00:00-04:00,direction:wind,direction,wind,Wind Direction,200,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T16:00:00-04:00,direction:wind,direction,wind,Wind Direction,190,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T17:00:00-04:00,direction:wind,direction,wind,Wind Direction,190,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T18:00:00-04:00,direction:wind,direction,wind,Wind Direction,190,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T19:00:00-04:00,direction:wind,direction,wind,Wind Direction,190,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T20:00:00-04:00,direction:wind,direction,wind,Wind Direction,190,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T23:00:00-04:00,direction:wind,direction,wind,Wind Direction,220,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T02:00:00-04:00,direction:wind,direction,wind,Wind Direction,230,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T05:00:00-04:00,direction:wind,direction,wind,Wind Direction,270,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T08:00:00-04:00,direction:wind,direction,wind,Wind Direction,300,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T11:00:00-04:00,direction:wind,direction,wind,Wind Direction,310,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T14:00:00-04:00,direction:wind,direction,wind,Wind Direction,310,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T17:00:00-04:00,direction:wind,direction,wind,Wind Direction,310,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T20:00:00-04:00,direction:wind,direction,wind,Wind Direction,310,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T02:00:00-04:00,direction:wind,direction,wind,Wind Direction,310,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T08:00:00-04:00,direction:wind,direction,wind,Wind Direction,0,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T14:00:00-04:00,direction:wind,direction,wind,Wind Direction,240,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T20:00:00-04:00,direction:wind,direction,wind,Wind Direction,190,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T02:00:00-04:00,direction:wind,direction,wind,Wind Direction,180,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T08:00:00-04:00,direction:wind,direction,wind,Wind Direction,170,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T14:00:00-04:00,direction:wind,direction,wind,Wind Direction,170,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T20:00:00-04:00,direction:wind,direction,wind,Wind Direction,170,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T02:00:00-04:00,direction:wind,direction,wind,Wind Direction,190,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T08:00:00-04:00,direction:wind,direction,wind,Wind Direction,210,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T14:00:00-04:00,direction:wind,direction,wind,Wind Direction,270,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T20:00:00-04:00,direction:wind,direction,wind,Wind Direction,290,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T02:00:00-04:00,direction:wind,direction,wind,Wind Direction,310,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T08:00:00-04:00,direction:wind,direction,wind,Wind Direction,320,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T14:00:00-04:00,direction:wind,direction,wind,Wind Direction,320,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T20:00:00-04:00,direction:wind,direction,wind,Wind Direction,280,degrees true
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T09:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,38,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T10:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,34,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T11:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,37,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T12:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,41,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T13:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,16,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T14:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,8,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T15:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,13,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T16:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,5,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T17:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,4,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T18:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,2,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T19:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,21,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T20:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,9,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T21:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,9,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T22:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,17,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T23:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,8,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T00:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,12,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T01:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,15,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T02:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,18,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T03:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,21,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T04:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,24,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T05:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,27,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T06:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,27,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T07:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,27,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T08:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,26,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T09:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,28,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T10:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,30,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T11:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,31,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T12:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,50,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T13:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,66,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T14:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,84,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T15:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,86,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T16:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,89,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T17:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,91,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T18:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,92,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T19:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,94,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T20:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,96,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T23:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,91,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T02:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,76,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T05:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,52,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T08:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,26,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T11:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,21,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T14:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,8,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T17:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,2,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T20:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,4,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T02:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,7,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T08:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,9,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T14:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,17,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T20:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,25,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T02:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,48,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T08:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,63,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T14:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,70,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T20:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,77,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T02:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,85,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T08:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,66,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T14:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,57,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T20:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,22,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T02:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,17,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T08:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,10,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T14:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,23,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T20:00:00-04:00,cloud-amount:total,cloud-amount,total,Cloud Cover Amount,16,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T09:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T10:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,75,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T11:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,78,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T12:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,80,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T13:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,81,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T14:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,82,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T15:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,82,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T16:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,83,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T17:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,83,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T18:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,82,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T19:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,80,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T20:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,77,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T21:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,75,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T22:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T23:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T00:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,69,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T01:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,68,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T02:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,66,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T03:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,66,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T04:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,64,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T05:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,64,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T06:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,64,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T07:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,68,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T08:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T09:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,75,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T10:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,78,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T11:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,84,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T12:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,83,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T13:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,83,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T14:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,83,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T15:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,80,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T16:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,80,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T17:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,78,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T18:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,78,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T19:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,77,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T20:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,77,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T23:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,75,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T02:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T05:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T08:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T11:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,75,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T14:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,78,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T17:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,78,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T20:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T02:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,62,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T08:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,66,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T14:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,82,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T20:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,77,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T02:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,66,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T08:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,68,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T14:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,86,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T20:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,77,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T02:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T08:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T14:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,87,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T20:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,77,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T02:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,66,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T08:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,68,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T14:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,82,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T20:00:00-04:00,temperature:apparent,temperature,apparent,Apparent Temperature,75,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T08:00:00-04:00,precipitation:ice,precipitation,ice,Ice Accumulation,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T14:00:00-04:00,precipitation:ice,precipitation,ice,Ice Accumulation,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T20:00:00-04:00,precipitation:ice,precipitation,ice,Ice Accumulation,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T02:00:00-04:00,precipitation:ice,precipitation,ice,Ice Accumulation,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T08:00:00-04:00,precipitation:ice,precipitation,ice,Ice Accumulation,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T14:00:00-04:00,precipitation:ice,precipitation,ice,Ice Accumulation,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T20:00:00-04:00,precipitation:ice,precipitation,ice,Ice Accumulation,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T02:00:00-04:00,precipitation:ice,precipitation,ice,Ice Accumulation,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T08:00:00-04:00,precipitation:ice,precipitation,ice,Ice Accumulation,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T14:00:00-04:00,precipitation:ice,precipitation,ice,Ice Accumulation,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T20:00:00-04:00,precipitation:ice,precipitation,ice,Ice Accumulation,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T02:00:00-04:00,precipitation:ice,precipitation,ice,Ice Accumulation,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T08:00:00-04:00,precipitation:snow,precipitation,snow,Snow Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T14:00:00-04:00,precipitation:snow,precipitation,snow,Snow Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T20:00:00-04:00,precipitation:snow,precipitation,snow,Snow Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T02:00:00-04:00,precipitation:snow,precipitation,snow,Snow Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T08:00:00-04:00,precipitation:snow,precipitation,snow,Snow Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T14:00:00-04:00,precipitation:snow,precipitation,snow,Snow Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T20:00:00-04:00,precipitation:snow,precipitation,snow,Snow Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T02:00:00-04:00,precipitation:snow,precipitation,snow,Snow Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T08:00:00-04:00,precipitation:snow,precipitation,snow,Snow Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T14:00:00-04:00,precipitation:snow,precipitation,snow,Snow Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T20:00:00-04:00,precipitation:snow,precipitation,snow,Snow Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T02:00:00-04:00,precipitation:snow,precipitation,snow,Snow Amount,0.00,inches
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T08:00:00-04:00,probability-of-precipitation:12 hour,probability-of-precipitation,12 hour,12 Hourly Probability of Precipitation,2,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T20:00:00-04:00,probability-of-precipitation:12 hour,probability-of-precipitation,12 hour,12 Hourly Probability of Precipitation,5,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T08:00:00-04:00,probability-of-precipitation:12 hour,probability-of-precipitation,12 hour,12 Hourly Probability of Precipitation,84,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T20:00:00-04:00,probability-of-precipitation:12 hour,probability-of-precipitation,12 hour,12 Hourly Probability of Precipitation,86,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T08:00:00-04:00,probability-of-precipitation:12 hour,probability-of-precipitation,12 hour,12 Hourly Probability of Precipitation,3,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T20:00:00-04:00,probability-of-precipitation:12 hour,probability-of-precipitation,12 hour,12 Hourly Probability of Precipitation,0,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T08:00:00-04:00,probability-of-precipitation:12 hour,probability-of-precipitation,12 hour,12 Hourly Probability of Precipitation,0,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T20:00:00-04:00,probability-of-precipitation:12 hour,probability-of-precipitation,12 hour,12 Hourly Probability of Precipitation,5,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T08:00:00-04:00,probability-of-precipitation:12 hour,probability-of-precipitation,12 hour,12 Hourly Probability of Precipitation,47,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T20:00:00-04:00,probability-of-precipitation:12 hour,probability-of-precipitation,12 hour,12 Hourly Probability of Precipitation,83,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T08:00:00-04:00,probability-of-precipitation:12 hour,probability-of-precipitation,12 hour,12 Hourly Probability of Precipitation,49,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T20:00:00-04:00,probability-of-precipitation:12 hour,probability-of-precipitation,12 hour,12 Hourly Probability of Precipitation,14,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T08:00:00-04:00,probability-of-precipitation:12 hour,probability-of-precipitation,12 hour,12 Hourly Probability of Precipitation,9,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T08:00:00-04:00,"fire-weather:risk from temperature, wind, and relative humidity",fire-weather,"risk from temperature, wind, and relative humidity","Fire Weather Outlook from Temperature, Wind, and Relative Humidity",No Areas,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T08:00:00-04:00,"fire-weather:risk from temperature, wind, and relative humidity",fire-weather,"risk from temperature, wind, and relative humidity","Fire Weather Outlook from Temperature, Wind, and Relative Humidity",No Areas,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T08:00:00-04:00,"fire-weather:risk from temperature, wind, and relative humidity",fire-weather,"risk from temperature, wind, and relative humidity","Fire Weather Outlook from Temperature, Wind, and Relative Humidity",No Areas,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T08:00:00-04:00,"fire-weather:risk from temperature, wind, and relative humidity",fire-weather,"risk from temperature, wind, and relative humidity","Fire Weather Outlook from Temperature, Wind, and Relative Humidity",No Areas,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T08:00:00-04:00,"fire-weather:risk from temperature, wind, and relative humidity",fire-weather,"risk from temperature, wind, and relative humidity","Fire Weather Outlook from Temperature, Wind, and Relative Humidity",No Areas,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T08:00:00-04:00,"fire-weather:risk from temperature, wind, and relative humidity",fire-weather,"risk from temperature, wind, and relative humidity","Fire Weather Outlook from Temperature, Wind, and Relative Humidity",No Areas,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T08:00:00-04:00,"fire-weather:risk from temperature, wind, and relative humidity",fire-weather,"risk from temperature, wind, and relative humidity","Fire Weather Outlook from Temperature, Wind, and Relative Humidity",No Areas,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T08:00:00-04:00,fire-weather:risk from dry thunderstorms,fire-weather,risk from dry thunderstorms,Fire Weather Outlook from Dry Thunderstorms,No Areas,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T08:00:00-04:00,fire-weather:risk from dry thunderstorms,fire-weather,risk from dry thunderstorms,Fire Weather Outlook from Dry Thunderstorms,No Areas,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T08:00:00-04:00,fire-weather:risk from dry thunderstorms,fire-weather,risk from dry thunderstorms,Fire Weather Outlook from Dry Thunderstorms,No Areas,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T08:00:00-04:00,fire-weather:risk from dry thunderstorms,fire-weather,risk from dry thunderstorms,Fire Weather Outlook from Dry Thunderstorms,No Areas,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T08:00:00-04:00,fire-weather:risk from dry thunderstorms,fire-weather,risk from dry thunderstorms,Fire Weather Outlook from Dry Thunderstorms,No Areas,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T08:00:00-04:00,fire-weather:risk from dry thunderstorms,fire-weather,risk from dry thunderstorms,Fire Weather Outlook from Dry Thunderstorms,No Areas,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T08:00:00-04:00,fire-weather:risk from dry thunderstorms,fire-weather,risk from dry thunderstorms,Fire Weather Outlook from Dry Thunderstorms,No Areas,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T09:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,8,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T10:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,8,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T11:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,10,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T12:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,10,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T13:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,11,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T14:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,12,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T15:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,12,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T16:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,11,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T17:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,10,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T18:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,9,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T19:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,6,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T20:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,5,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T21:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,3,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T22:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,3,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T23:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,3,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T00:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,3,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T01:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,3,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T02:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,3,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T03:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,2,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T04:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,2,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T05:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,3,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T06:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,4,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T07:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,5,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T08:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,7,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T09:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,10,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T10:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,14,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T11:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,18,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T12:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,21,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T13:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,23,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T14:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,24,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T15:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,24,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T16:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,24,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T17:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,23,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T18:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,22,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T19:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,21,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T20:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,20,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T23:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,17,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T02:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,15,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T05:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,14,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T08:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,17,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T11:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,18,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T14:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,20,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T17:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,18,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T20:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,12,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T02:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,6,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T08:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,2,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T14:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,9,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T20:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,10,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T02:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,8,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T08:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,9,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T14:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,20,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T20:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,16,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T02:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,14,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T08:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,14,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T14:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,17,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T20:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,11,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T02:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,9,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T08:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,8,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T14:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,10,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T20:00:00-04:00,wind-speed:gust,wind-speed,gust,Wind Speed Gust,6,knots
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T09:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,52,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T10:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,45,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T11:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,38,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T12:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,33,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T13:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,28,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T14:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,28,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T15:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,27,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T16:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,25,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T17:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,26,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T18:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,28,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T19:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,32,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T20:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,39,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T21:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,46,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T22:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,51,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T23:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,57,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T00:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,59,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T01:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,66,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T02:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,68,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T03:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,70,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T04:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,78,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T05:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,81,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T06:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,84,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T07:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,78,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T08:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,71,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T09:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,66,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T10:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,60,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T11:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,53,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T12:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,51,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T13:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,51,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T14:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,53,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T15:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,56,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T16:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,62,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T17:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,69,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T18:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,69,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T19:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,74,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T20:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,82,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T23:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,97,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T02:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,97,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T05:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,90,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T08:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,85,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T11:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,66,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T14:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,54,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T17:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,49,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T20:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,57,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T02:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,75,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T08:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,73,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T14:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,41,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T20:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,56,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T02:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,90,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T08:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,93,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T14:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,63,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T20:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,79,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T02:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,100,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T08:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,93,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T14:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,63,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T20:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,69,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T02:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,87,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T08:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,81,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T14:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,49,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T20:00:00-04:00,humidity:relative,humidity,relative,Relative Humidity,62,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T02:00:00-04:00,humidity:maximum relative,humidity,maximum relative,Daily Maximum Relative Humidity,81,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T02:00:00-04:00,humidity:maximum relative,humidity,maximum relative,Daily Maximum Relative Humidity,84,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T02:00:00-04:00,humidity:maximum relative,humidity,maximum relative,Daily Maximum Relative Humidity,94,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T02:00:00-04:00,humidity:maximum relative,humidity,maximum relative,Daily Maximum Relative Humidity,78,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T02:00:00-04:00,humidity:maximum relative,humidity,maximum relative,Daily Maximum Relative Humidity,96,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T02:00:00-04:00,humidity:maximum relative,humidity,maximum relative,Daily Maximum Relative Humidity,100,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T02:00:00-04:00,humidity:maximum relative,humidity,maximum relative,Daily Maximum Relative Humidity,90,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T14:00:00-04:00,humidity:minimum relative,humidity,minimum relative,Daily Minimum Relative Humidity,25,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T14:00:00-04:00,humidity:minimum relative,humidity,minimum relative,Daily Minimum Relative Humidity,56,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T14:00:00-04:00,humidity:minimum relative,humidity,minimum relative,Daily Minimum Relative Humidity,48,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T14:00:00-04:00,humidity:minimum relative,humidity,minimum relative,Daily Minimum Relative Humidity,40,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T14:00:00-04:00,humidity:minimum relative,humidity,minimum relative,Daily Minimum Relative Humidity,61,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T14:00:00-04:00,humidity:minimum relative,humidity,minimum relative,Daily Minimum Relative Humidity,57,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T14:00:00-04:00,humidity:minimum relative,humidity,minimum relative,Daily Minimum Relative Humidity,46,percent
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T09:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,67,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T10:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,69,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T11:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T12:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,72,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T13:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T14:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,74,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T15:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,74,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T16:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T17:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,72,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T18:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T19:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,70,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T20:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,68,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T21:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,66,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T22:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,65,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T23:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,64,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T00:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,63,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T01:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,62,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T02:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,62,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T03:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,61,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T04:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,61,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T05:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,61,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T06:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,63,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T07:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,65,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T08:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,68,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T09:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T10:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,74,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T11:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,77,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T12:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,77,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T13:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,77,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T14:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,75,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T15:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,74,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T16:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,74,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T17:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,74,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T18:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T19:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T20:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T23:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T02:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,72,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T05:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T08:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,70,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T11:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T14:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,75,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T17:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T20:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,66,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T02:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,59,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T08:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,63,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T14:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,76,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T20:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,69,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T02:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,64,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T08:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,68,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T14:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,79,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T20:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,73,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T02:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,70,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T08:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,72,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T14:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,80,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T20:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,71,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T02:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,63,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T08:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,65,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T14:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,77,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T20:00:00-04:00,temperature:wet bulb globe,temperature,wet bulb globe,Wet Bulb Globe Temperature,69,Fahrenheit
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-17T08:00:00-04:00,heat-risk:heat-risk,heat-risk,heat-risk,Heat Risk,Minor,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-18T02:00:00-04:00,heat-risk:heat-risk,heat-risk,heat-risk,Heat Risk,Minor,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-19T02:00:00-04:00,heat-risk:heat-risk,heat-risk,heat-risk,Heat Risk,Minor,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-20T02:00:00-04:00,heat-risk:heat-risk,heat-risk,heat-risk,Heat Risk,Minor,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-21T02:00:00-04:00,heat-risk:heat-risk,heat-risk,heat-risk,Heat Risk,Minor,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-22T02:00:00-04:00,heat-risk:heat-risk,heat-risk,heat-risk,Heat Risk,Minor,
+"Hartford, CT",2026-07-17T12:25:03Z,2026-07-23T02:00:00-04:00,heat-risk:heat-risk,heat-risk,heat-risk,Heat Risk,Minor,
